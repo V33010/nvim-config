@@ -4,7 +4,7 @@ return {
         require("conform").setup({
             formatters_by_ft = {
                 lua = { "stylua" },
-                python = { "isort", "black" },
+                python = { "ruff_fix", "ruff_format" },
                 rust = { "rustfmt" },
                 c = { "clang_format" },
                 cpp = { "clang_format" },
