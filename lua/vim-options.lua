@@ -84,3 +84,8 @@ vim.g.clipboard = {
 -- Wrap selected text in parentheses in visual mode
 -- vim.keymap.set("v", "<leader>p", 'c(<C-r>")<Esc>h', { noremap = true, silent = true })
 vim.keymap.set("v", "<leader>p", 'c(<C-r>")<Esc>', { noremap = true, silent = true })
+
+-- folds
+vim.opt.foldmethod = "expr"
+vim.opt.foldexpr = "v:lua.vim.treesitter.foldexpr()"
+vim.opt.foldlevel = 99
